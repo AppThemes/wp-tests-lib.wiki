@@ -1,6 +1,6 @@
 Initial set up:
 
-```
+```bash
 git svn clone http://unit-test.svn.wordpress.org/trunk/includes wp-tests-lib
 
 # set up author mapping from svn to github users
