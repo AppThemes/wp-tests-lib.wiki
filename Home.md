@@ -1,0 +1,1 @@
+Welcome to the wp-tests-lib wiki!
