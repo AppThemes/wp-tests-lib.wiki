@@ -25,5 +25,5 @@ git push --mirror -u origin master
 git svn rebase
 
 # push them to github
-git push --mirror git@github.com:AppThemes/wp-tests-lib.git
+git push --mirror
 ```
