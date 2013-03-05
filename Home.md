@@ -1,4 +1,6 @@
-Initial set up:
+To mirror the commits made to the SVN repo on wordpress.org, a tool called git-svn is used.
+
+### Initial set up
 
 ```bash
 # get author mapping from svn to github users
