@@ -14,7 +14,8 @@ git svn init http://unit-test.svn.wordpress.org/trunk/includes
 git config svn.authorsfile ../wp-tests-lib-authors/authors.txt
 
 # push mirror up to github
-git push --mirror git@github.com:scribu/wp-tests-lib.git
+git remote add origin git@github.com:AppThemes/wp-tests-lib.git
+git push --mirror -u origin master
 ```
 
 ### Updating the mirror
@@ -24,5 +25,5 @@ git push --mirror git@github.com:scribu/wp-tests-lib.git
 git svn rebase
 
 # push them to github
-git push --mirror git@github.com:scribu/wp-tests-lib.git
+git push --mirror git@github.com:AppThemes/wp-tests-lib.git
 ```
