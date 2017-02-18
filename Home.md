@@ -10,7 +10,7 @@ git clone git://gist.github.com/3989135.git wp-tests-lib-authors
 
 # get commits from svn
 mkdir wp-tests-lib && cd wp-tests-lib
-git svn init http://unit-test.svn.wordpress.org/trunk/includes
+git svn init https://develop.svn.wordpress.org/trunk/tests/phpunit/includes/
 git config svn.authorsfile ../wp-tests-lib-authors/authors.txt
 
 # push mirror up to github
